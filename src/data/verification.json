@@ -1,0 +1,925 @@
+{
+ "1": {
+  "address": "amit@4fin.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.135Z"
+ },
+ "2": {
+  "address": "kshitij@4basecare.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "3": {
+  "address": "pranav@acciorobotics.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "4": {
+  "address": "yash@acknoledger.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "5": {
+  "address": "satyachakra@gmail.com",
+  "status": "free-mail",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": true,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "6": {
+  "address": "satyachakra@gmail.com",
+  "status": "free-mail",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": true,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "7": {
+  "address": "satyachakra@gmail.com",
+  "status": "free-mail",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": true,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "8": {
+  "address": "nishank@anar.biz",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "10": {
+  "address": "vikul@bimaplan.co",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "15": {
+  "address": "skholkar@bliveevstore.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "18": {
+  "address": "mehul.agrawal@cars24.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "25": {
+  "address": "nirmitparikh@apna.co",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "26": {
+  "address": "prashant.sachan@appsforbharat.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "27": {
+  "address": "rajamanohar@aquaconnect.blue",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "28": {
+  "address": "caesar.sengupta@arbo.works",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "29": {
+  "address": "ganesh@arcatron.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "31": {
+  "address": "manoj@atomberg.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "32": {
+  "address": "shibam@atomberg.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "34": {
+  "address": "varun@avalonlabs.co",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "35": {
+  "address": "vdomkundwar@bettercapital.vc",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "36": {
+  "address": "pravin.agarwala@betterplace.co.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "37": {
+  "address": "rahul@betterhalf.ai",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "38": {
+  "address": "prabhkiran@bewakoof.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "39": {
+  "address": "sai.gole@bharatagri.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "40": {
+  "address": "shashvat@bharatpe.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "41": {
+  "address": "ahmed@biconomy.io",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "42": {
+  "address": "aniket@biconomy.io",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "43": {
+  "address": "chaitanya@bijnis.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "44": {
+  "address": "arindam.choudhury@icanpe.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "45": {
+  "address": "gaurav@axio.co.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "46": {
+  "address": "sashank@axio.co.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "48": {
+  "address": "amit@cardekho.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-01": {
+  "address": "vivek@sarvam.ai",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-02": {
+  "address": "hiring@composio.dev",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-03": {
+  "address": "pawan@skyroot.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-04": {
+  "address": "awais@pixxel.space",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-05": {
+  "address": "vijay@atomicwork.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-06": {
+  "address": "sri@rocketlane.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-07": {
+  "address": "bala@tessell.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-08": {
+  "address": "amit@weekday.works",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-09": {
+  "address": "vimal@superkalam.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-10": {
+  "address": "raghav@algotest.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-11": {
+  "address": "manish@surebright.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-12": {
+  "address": "careers@humanarchive.ai",
+  "status": "role-account",
+  "checks": {
+   "syntax": true,
+   "roleAccount": true,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-13": {
+  "address": "aayush@snabbit.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-14": {
+  "address": "pinak@ripik.ai",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-15": {
+  "address": "varun@enterpret.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-16": {
+  "address": "amit@richpanel.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-17": {
+  "address": "arjun@clinikally.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-18": {
+  "address": "ankit@gromo.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-19": {
+  "address": "abhinav@orangewood.co",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-20": {
+  "address": "srijan@lighthouz.ai",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-21": {
+  "address": "careers@aktoria.ai",
+  "status": "role-account",
+  "checks": {
+   "syntax": true,
+   "roleAccount": true,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-22": {
+  "address": "satish@1acre.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-23": {
+  "address": "soham@wisdom.ai",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-24": {
+  "address": "amit@zamp.finance",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-25": {
+  "address": "akash@cashfree.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-26": {
+  "address": "harshil@razorpay.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-27": {
+  "address": "aadit@zeptonow.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-29": {
+  "address": "tarun@atherenergy.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-30": {
+  "address": "abhiraj@urbancompany.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-31": {
+  "address": "aayush@inito.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-32": {
+  "address": "nikunj@neodocs.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-33": {
+  "address": "manish@materialdepot.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-34": {
+  "address": "sanjay@landeed.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-35": {
+  "address": "vivaan@optifye.ai",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-36": {
+  "address": "ashish@shortloop.dev",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-37": {
+  "address": "madhav@vahan.co",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-38": {
+  "address": "abhinav@joinfleek.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-39": {
+  "address": "suhas@simpleenergy.in",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ },
+ "hire-40": {
+  "address": "ritesh@arivihan.com",
+  "status": "unchecked",
+  "checks": {
+   "syntax": true,
+   "roleAccount": false,
+   "freeMail": false,
+   "mx": null,
+   "smtp": null,
+   "catchAll": null
+  },
+  "checkedAt": "2026-12-08T04:07:23.136Z"
+ }
+}
