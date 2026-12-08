@@ -5,6 +5,8 @@
 
 Upload your CV, discover relevant founders, review personalised email drafts and track your outreach — all in one workspace.
 
+live server:https://founder-reach-beta.vercel.app/
+bakend live server:
 ## pics
 
 
